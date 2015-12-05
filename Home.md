@@ -1,1 +1,1 @@
-If you want to learn how to use this library, start reading [How to get started](https://github.com/EXH3Y/TeleBot/wiki/How-to-get-started).
+If you want to learn how to use this library, start reading [Getting started](https://github.com/EXH3Y/TeleBot/wiki/Getting-started).
