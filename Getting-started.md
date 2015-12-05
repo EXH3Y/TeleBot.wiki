@@ -8,10 +8,12 @@ Just start by creating a TeleBot object and register your actions to react to th
     bot.registerCommandAction("/test", new TestAction(bot));
     bot.start();
 
-**TestAction:**
+**TestAction (implementing TelegramActionHandler):**
+
+    private TeleBot bot;
 
     public TestAction(TeleBot bot) {
-      super(bot, "Test");
+      this.bot = bot;
     }
     
     @Override
