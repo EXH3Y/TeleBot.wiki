@@ -32,7 +32,7 @@ public void onCommandReceive(int chatId, JSONObject responseObject) {
 Now that you are able to implement a simple bot using TeleBot, you might want to take a look on some more cool features added by this library.
 
 ## TelegramMessage class
-This object type is intended to make the handling of messages sent by the Telegram servers easier by adding methods to request data from the JSONObject. A short example how to use the object type in an onCommandReceive method:
+This object type is intended to make the handling of messages sent by the Telegram servers easier by adding methods to request data from the JSONObject. A short example how to use the object type in the onCommandReceive method:
 ```java
 @Override
 public void onCommandReceive(int chatId, JSONObject responseObject) {
