@@ -17,10 +17,10 @@ Just start by creating a TeleBot object and register your actions to react to th
     }
     
     @Override
-    public void onCommandReceive(JSONObject responseObject) {
+    public void onCommandReceive(int chatId, JSONObject responseObject) {
       
       try {
-        bot.sendMessage(responseObject.getJSONObject("chat").getInt("id"), "Responding to 'test'");
+        bot.sendMessage(chatId, "Responding to 'test'");
       } catch (JSONException | UnirestException e) {
         // Catch the error
       }
